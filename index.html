@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nadine Nurul Azzahra - A mind that thinks in words, a heart that listens to music. Personal writer portfolio showcasing poetry and musical inspirations.">
+  <meta name="keywords" content="Nadine Nurul Azzahra, poetry, writer, music, creative writing">
+  <meta name="author" content="Nadine Nurul Azzahra">
+  <title>Nadine Nurul Azzahra | Writer &amp; Poet</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="/_sdk/data_sdk.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;family=Quicksand:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    :root {
+      --bg-primary: #fdf6f9;
+      --bg-secondary: #ffffff;
+      --text-primary: #4a3728;
+      --accent-primary: #d4a5b9;
+      --accent-secondary: #9b8aa6;
+    }
+    
+    .dark {
+      --bg-primary: #1a1520;
+      --bg-secondary: #2d2535;
+      --text-primary: #f5e6eb;
+      --accent-primary: #d4a5b9;
+      --accent-secondary: #b8a5c7;
+    }
+    
+    * {
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    
+    .font-heading {
+      font-family: 'Cormorant Garamond', serif;
+    }
+    
+    .font-body {
+      font-family: 'Quicksand', sans-serif;
+    }
+    
+    .parallax-bg {
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    .slide-left {
+      opacity: 0;
+      transform: translateX(-50px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    
+    .slide-left.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    
+    .slide-right {
+      opacity: 0;
+      transform: translateX(50px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    
+    .slide-right.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    
+    .progress-bar {
+      background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+      transition: width 1.5s ease-out;
+    }
+    
+    .card-hover {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(212, 165, 185, 0.2);
+    }
+    
+    .music-note {
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .flower-decoration {
+      position: absolute;
+      opacity: 0.15;
+      pointer-events: none;
+    }
+    
+    .chatbot-btn {
+      animation: pulse-soft 2s ease-in-out infinite;
+    }
+    
+    @keyframes pulse-soft {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+    
+    .nav-link {
+      position: relative;
+    }
+    
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--accent-primary);
+      transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover::after {
+      width: 100%;
+    }
+    
+    .sidebar {
+      scrollbar-width: thin;
+      scrollbar-color: var(--accent-primary) transparent;
+    }
+    
+    .counter-number {
+      font-variant-numeric: tabular-nums;
+    }
+    
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    
+    ::-webkit-scrollbar-track {
+      background: var(--bg-primary);
+    }
+    
+    ::-webkit-scrollbar-thumb {
+      background: var(--accent-primary);
+      border-radius: 4px;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+ </head>
+ <body class="h-full font-body overflow-x-hidden" style="background-color: var(--bg-primary); color: var(--text-primary);"><!-- Floating Flower Decorations -->
+  <div class="flower-decoration top-20 left-10 w-32 h-32">
+   <svg viewbox="0 0 100 100" fill="currentColor" style="color: var(--accent-primary);"><path d="M50 10c5 15 20 20 35 15-10 15-5 35 10 45-20-5-35 5-45 25-10-20-25-30-45-25 15-10 20-30 10-45 15 5 30 0 35-15z" />
+   </svg>
+  </div>
+  <div class="flower-decoration bottom-40 right-10 w-24 h-24">
+   <svg viewbox="0 0 100 100" fill="currentColor" style="color: var(--accent-secondary);"><circle cx="50" cy="30" r="15" /> <circle cx="30" cy="50" r="15" /> <circle cx="70" cy="50" r="15" /> <circle cx="40" cy="70" r="15" /> <circle cx="60" cy="70" r="15" /> <circle cx="50" cy="50" r="12" />
+   </svg>
+  </div><!-- Header / Navbar -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md" style="background-color: rgba(253, 246, 249, 0.9);">
+   <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16"><a href="#home" class="font-heading text-2xl font-semibold" style="color: var(--accent-primary);"> Nadine </a> <!-- Desktop Nav -->
+     <div class="hidden md:flex items-center space-x-8"><a href="#home" class="nav-link font-medium">Home</a> <a href="#about" class="nav-link font-medium">About</a> <a href="#portfolio" class="nav-link font-medium">Portfolio</a> <a href="#cv" class="nav-link font-medium">CV</a> <a href="#contact" class="nav-link font-medium">Contact</a>
+     </div>
+     <div class="flex items-center space-x-4"><!-- Dark/Light Mode Toggle --> <button id="theme-toggle" class="p-2 rounded-full" style="background-color: var(--bg-secondary);" aria-label="Toggle theme">
+       <svg id="sun-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+       </svg>
+       <svg id="moon-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+       </svg></button> <!-- Mobile Menu Button --> <button id="mobile-menu-btn" class="md:hidden p-2" aria-label="Open menu">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+       </svg></button>
+     </div>
+    </div><!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden pb-4">
+     <div class="flex flex-col space-y-3"><a href="#home" class="px-3 py-2 rounded-lg font-medium" style="background-color: var(--bg-secondary);">Home</a> <a href="#about" class="px-3 py-2 rounded-lg font-medium" style="background-color: var(--bg-secondary);">About</a> <a href="#portfolio" class="px-3 py-2 rounded-lg font-medium" style="background-color: var(--bg-secondary);">Portfolio</a> <a href="#cv" class="px-3 py-2 rounded-lg font-medium" style="background-color: var(--bg-secondary);">CV</a> <a href="#contact" class="px-3 py-2 rounded-lg font-medium" style="background-color: var(--bg-secondary);">Contact</a>
+     </div>
+    </div>
+   </nav>
+  </header><!-- Main Content with Sidebar -->
+  <div class="flex"><!-- Sidebar -->
+   <aside id="sidebar" class="hidden lg:block fixed left-0 top-16 w-20 h-full sidebar z-40" style="background-color: var(--bg-secondary);">
+    <div class="flex flex-col items-center py-8 space-y-6"><a href="mailto:nadinenurulazzahra@gmail.com" class="p-3 rounded-full card-hover" style="background-color: var(--bg-primary);" aria-label="Email">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24" style="color: var(--accent-primary);"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+      </svg></a> <a href="https://instagram.com/nadineazrl" target="_blank" rel="noopener noreferrer" class="p-3 rounded-full card-hover" style="background-color: var(--bg-primary);" aria-label="Instagram">
+      <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24" style="color: var(--accent-primary);"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+      </svg></a>
+     <div class="w-px h-20" style="background-color: var(--accent-primary); opacity: 0.3;"></div><span class="text-xs font-medium vertical-text" style="writing-mode: vertical-rl; color: var(--accent-secondary);">Follow Me</span>
+    </div>
+   </aside><!-- Main Content -->
+   <main class="flex-1 lg:ml-20"><!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-16"><!-- Background Gradient -->
+     <div class="absolute inset-0 opacity-30" style="background: radial-gradient(ellipse at top right, #e8b4c8 0%, transparent 50%), radial-gradient(ellipse at bottom left, #b8a5c7 0%, transparent 50%);"></div><!-- Floating Music Notes -->
+     <div class="absolute top-32 right-20 music-note opacity-20">
+      <svg class="w-16 h-16" fill="currentColor" viewbox="0 0 24 24" style="color: var(--accent-primary);"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
+      </svg>
+     </div>
+     <div class="absolute bottom-40 left-32 music-note opacity-20" style="animation-delay: 1s;">
+      <svg class="w-12 h-12" fill="currentColor" viewbox="0 0 24 24" style="color: var(--accent-secondary);"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
+      </svg>
+     </div>
+     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+      <div class="fade-in"><!-- Aesthetic Flower SVG -->
+       <div class="mb-8 flex justify-center">
+        <svg class="w-40 h-40 sm:w-56 sm:h-56" viewbox="0 0 200 200" fill="none"><defs>
+          <lineargradient id="flowerGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+           <stop offset="0%" style="stop-color:#f5c6d6" />
+           <stop offset="50%" style="stop-color:#d4a5b9" />
+           <stop offset="100%" style="stop-color:#b8a5c7" />
+          </lineargradient>
+          <lineargradient id="flowerGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+           <stop offset="0%" style="stop-color:#e8d5dc" />
+           <stop offset="100%" style="stop-color:#c9b8d1" />
+          </lineargradient>
+         </defs> <!-- Outer petals --> <ellipse cx="100" cy="45" rx="25" ry="40" fill="url(#flowerGrad1)" opacity="0.8" /> <ellipse cx="100" cy="155" rx="25" ry="40" fill="url(#flowerGrad1)" opacity="0.8" /> <ellipse cx="45" cy="100" rx="40" ry="25" fill="url(#flowerGrad1)" opacity="0.8" /> <ellipse cx="155" cy="100" rx="40" ry="25" fill="url(#flowerGrad1)" opacity="0.8" /> <!-- Diagonal petals --> <ellipse cx="60" cy="60" rx="22" ry="35" fill="url(#flowerGrad2)" opacity="0.7" transform="rotate(-45 60 60)" /> <ellipse cx="140" cy="60" rx="22" ry="35" fill="url(#flowerGrad2)" opacity="0.7" transform="rotate(45 140 60)" /> <ellipse cx="60" cy="140" rx="22" ry="35" fill="url(#flowerGrad2)" opacity="0.7" transform="rotate(45 60 140)" /> <ellipse cx="140" cy="140" rx="22" ry="35" fill="url(#flowerGrad2)" opacity="0.7" transform="rotate(-45 140 140)" /> <!-- Center --> <circle cx="100" cy="100" r="20" fill="#f8e1e8" /> <circle cx="100" cy="100" r="12" fill="#d4a5b9" /> <!-- Small details --> <circle cx="95" cy="95" r="3" fill="#c49aad" opacity="0.6" /> <circle cx="105" cy="98" r="2" fill="#c49aad" opacity="0.6" /> <circle cx="100" cy="105" r="2.5" fill="#c49aad" opacity="0.6" />
+        </svg>
+       </div>
+       <h1 id="hero-title" class="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light italic leading-tight mb-6">A mind that thinks in words,<br><span style="color: var(--accent-primary);">a heart that listens to music.</span></h1>
+       <p class="font-body text-lg sm:text-xl opacity-70 max-w-2xl mx-auto mb-10">Welcome to the world of Nadine Nurul Azzahra</p><a href="#about" class="inline-flex items-center px-8 py-3 rounded-full font-medium transition-all card-hover" style="background-color: var(--accent-primary); color: white;"> Discover More 
+        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+        </svg></a>
+      </div>
+     </div><!-- Scroll Indicator -->
+     <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2">
+      <div class="w-6 h-10 rounded-full border-2 flex justify-center pt-2" style="border-color: var(--accent-primary);">
+       <div class="w-1 h-3 rounded-full animate-bounce" style="background-color: var(--accent-primary);"></div>
+      </div>
+     </div>
+    </section><!-- About Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8">
+     <div class="max-w-6xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-12 items-center"><!-- Profile Image -->
+       <div class="slide-left">
+        <div class="relative">
+         <div class="absolute -inset-4 rounded-3xl opacity-20" style="background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));"></div><img src="https://img.sanishtech.com/u/c98eb29781aed688a4ab19af5f8f9676.jpg" alt="Nadine Nurul Azzahra" loading="lazy" class="relative rounded-3xl w-full max-w-md mx-auto shadow-xl object-cover aspect-square" style="border: 4px solid var(--bg-secondary);" onerror="console.error('Image failed to load:', this.src); this.style.background='linear-gradient(135deg, #d4a5b9, #b8a5c7)'; this.alt='Nadine Nurul Azzahra';"> <!-- Decorative elements -->
+         <div class="absolute -bottom-6 -right-6 w-24 h-24 rounded-full opacity-30" style="background-color: var(--accent-primary);"></div>
+         <div class="absolute -top-4 -left-4 w-16 h-16 rounded-full opacity-20" style="background-color: var(--accent-secondary);"></div>
+        </div>
+       </div><!-- About Content -->
+       <div class="slide-right"><span class="text-sm font-medium tracking-wider uppercase" style="color: var(--accent-primary);">About Me</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-semibold mt-2 mb-6">Nadine Nurul Azzahra</h2>
+        <p id="about-text" class="text-lg leading-relaxed mb-6 opacity-80">Between melodies and quiet moments, Nadine writes poetry inspired by music and emotion. Writing becomes a gentle way to hold onto feelings that sound leaves behind.</p><!-- Musical Staff Illustration -->
+        <div class="my-8 p-6 rounded-2xl" style="background-color: var(--bg-secondary);">
+         <svg class="w-full h-24" viewbox="0 0 400 80" fill="none"><!-- Staff Lines --> <line x1="0" y1="20" x2="400" y2="20" stroke="currentColor" stroke-opacity="0.3" /> <line x1="0" y1="30" x2="400" y2="30" stroke="currentColor" stroke-opacity="0.3" /> <line x1="0" y1="40" x2="400" y2="40" stroke="currentColor" stroke-opacity="0.3" /> <line x1="0" y1="50" x2="400" y2="50" stroke="currentColor" stroke-opacity="0.3" /> <line x1="0" y1="60" x2="400" y2="60" stroke="currentColor" stroke-opacity="0.3" /> <!-- Treble Clef --> <text x="20" y="55" font-size="48" fill="currentColor" style="color: var(--accent-primary);" font-family="serif">
+           𝄞
+          </text> <!-- Notes --> <ellipse cx="80" cy="40" rx="8" ry="6" fill="currentColor" style="color: var(--accent-primary);" /> <line x1="88" y1="40" x2="88" y2="15" stroke="currentColor" stroke-width="2" style="color: var(--accent-primary);" /> <ellipse cx="130" cy="50" rx="8" ry="6" fill="currentColor" style="color: var(--accent-secondary);" /> <line x1="138" y1="50" x2="138" y2="25" stroke="currentColor" stroke-width="2" style="color: var(--accent-secondary);" /> <ellipse cx="180" cy="30" rx="8" ry="6" fill="currentColor" style="color: var(--accent-primary);" /> <line x1="188" y1="30" x2="188" y2="55" stroke="currentColor" stroke-width="2" style="color: var(--accent-primary);" /> <ellipse cx="230" cy="45" rx="8" ry="6" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--accent-secondary);" /> <line x1="238" y1="45" x2="238" y2="20" stroke="currentColor" stroke-width="2" style="color: var(--accent-secondary);" /> <ellipse cx="280" cy="35" rx="8" ry="6" fill="currentColor" style="color: var(--accent-primary);" /> <line x1="288" y1="35" x2="288" y2="60" stroke="currentColor" stroke-width="2" style="color: var(--accent-primary);" /> <ellipse cx="330" cy="55" rx="8" ry="6" fill="currentColor" style="color: var(--accent-secondary);" /> <line x1="338" y1="55" x2="338" y2="30" stroke="currentColor" stroke-width="2" style="color: var(--accent-secondary);" /> <!-- Rest symbol --> <text x="370" y="48" font-size="24" fill="currentColor" style="color: var(--accent-primary);" font-family="serif">
+           𝄽
+          </text>
+         </svg>
+         <p class="text-center text-sm mt-4 italic opacity-60">Where words meet melody</p>
+        </div>
+        <p class="text-base leading-relaxed opacity-70">Nadine Nurul Azzahra finds comfort in music and writes pieces inspired by the feelings melodies leave behind. Drawn to beautiful sentences and subtle meanings, she turns sound into words.</p>
+       </div>
+      </div>
+     </div>
+    </section><!-- Skills / Interests Section -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8" style="background-color: var(--bg-secondary);">
+     <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12 fade-in"><span class="text-sm font-medium tracking-wider uppercase" style="color: var(--accent-primary);">What Brings Joy</span>
+       <h2 class="font-heading text-3xl sm:text-4xl font-semibold mt-2">Little Things That Matter</h2>
+      </div>
+      <div class="space-y-8 fade-in"><!-- Reading Progress -->
+       <div class="p-6 rounded-2xl" style="background-color: var(--bg-primary);">
+        <div class="flex justify-between items-center mb-3"><span class="font-medium flex items-center">
+          <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewbox="0 0 24 24" style="color: var(--accent-primary);"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg> Reading until her eyes ache </span> <span class="font-semibold" style="color: var(--accent-primary);">85%</span>
+        </div>
+        <div class="w-full h-3 rounded-full overflow-hidden" style="background-color: var(--bg-secondary);">
+         <div class="progress-bar h-full rounded-full" style="width: 0%;" data-target="85"></div>
+        </div>
+       </div><!-- Listening Progress -->
+       <div class="p-6 rounded-2xl" style="background-color: var(--bg-primary);">
+        <div class="flex justify-between items-center mb-3"><span class="font-medium flex items-center">
+          <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewbox="0 0 24 24" style="color: var(--accent-secondary);"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+          </svg> Listening to songs that bleed </span> <span class="font-semibold" style="color: var(--accent-secondary);">90%</span>
+        </div>
+        <div class="w-full h-3 rounded-full overflow-hidden" style="background-color: var(--bg-secondary);">
+         <div class="progress-bar h-full rounded-full" style="width: 0%;" data-target="90"></div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- Counter Stats Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+     <div class="max-w-5xl mx-auto">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center fade-in">
+       <div class="p-6">
+        <div class="counter-number font-heading text-4xl sm:text-5xl font-semibold" style="color: var(--accent-primary);" data-target="4">
+         0
+        </div>
+        <p class="mt-2 text-sm opacity-70">Poems Written</p>
+       </div>
+       <div class="p-6">
+        <div class="counter-number font-heading text-4xl sm:text-5xl font-semibold" style="color: var(--accent-secondary);" data-target="3">
+         0
+        </div>
+        <p class="mt-2 text-sm opacity-70">Songs Loved</p>
+       </div>
+       <div class="p-6">
+        <div class="counter-number font-heading text-4xl sm:text-5xl font-semibold" style="color: var(--accent-primary);" data-target="2">
+         0
+        </div>
+        <p class="mt-2 text-sm opacity-70">Leadership Roles</p>
+       </div>
+       <div class="p-6">
+        <div class="counter-number font-heading text-4xl sm:text-5xl font-semibold" style="color: var(--accent-secondary);" data-target="1">
+         0
+        </div>
+        <p class="mt-2 text-sm opacity-70">Creative Soul</p>
+       </div>
+      </div>
+     </div>
+    </section><!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 px-4 sm:px-6 lg:px-8" style="background-color: var(--bg-secondary);">
+     <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12 fade-in"><span class="text-sm font-medium tracking-wider uppercase" style="color: var(--accent-primary);">Portfolio</span>
+       <h2 class="font-heading text-3xl sm:text-4xl font-semibold mt-2">Creative Works</h2>
+      </div><!-- Filter Buttons -->
+      <div class="flex flex-wrap justify-center gap-4 mb-12 fade-in"><button class="filter-btn active px-6 py-2 rounded-full font-medium transition-all" data-filter="all" style="background-color: var(--accent-primary); color: white;"> All </button> <button class="filter-btn px-6 py-2 rounded-full font-medium transition-all" data-filter="words" style="background-color: var(--bg-primary);"> Words she writes </button> <button class="filter-btn px-6 py-2 rounded-full font-medium transition-all" data-filter="music" style="background-color: var(--bg-primary);"> Music she listens to </button>
+      </div><!-- Portfolio Grid -->
+      <div id="portfolio-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"><!-- Words Portfolio Items -->
+       <article class="portfolio-item card-hover rounded-2xl overflow-hidden fade-in" data-category="words" style="background-color: var(--bg-primary);">
+        <div class="p-6">
+         <div class="flex items-center mb-4"><span class="px-3 py-1 rounded-full text-xs font-medium" style="background-color: var(--accent-primary); color: white;">Poetry</span>
+         </div>
+         <h3 class="font-heading text-xl font-semibold mb-3">The Only Hoax I Believe In</h3>
+         <p class="text-sm italic opacity-80 leading-relaxed">it was never real,<br>
+           at least not in the way i wanted it to be.<br>
+           no promises, no confessions—<br>
+           just passing glances,<br>
+           just quiet warmth,<br>
+           just the comfort of you being there.</p>
+        </div>
+       </article>
+       <article class="portfolio-item card-hover rounded-2xl overflow-hidden fade-in" data-category="words" style="background-color: var(--bg-primary);">
+        <div class="p-6">
+         <div class="flex items-center mb-4"><span class="px-3 py-1 rounded-full text-xs font-medium" style="background-color: var(--accent-secondary); color: white;">Poetry</span>
+         </div>
+         <h3 class="font-heading text-xl font-semibold mb-3">Blue</h3>
+         <p class="text-sm italic opacity-80 leading-relaxed">there are many kinds of sadness.<br>
+           some are loud and breaking.<br>
+           some are quiet and stay for years.<br>
+           yours was the quiet kind.<br>
+           the kind that never asked to be felt,<br>
+           but lingered anyway</p>
+        </div>
+       </article>
+       <article class="portfolio-item card-hover rounded-2xl overflow-hidden fade-in" data-category="words" style="background-color: var(--bg-primary);">
+        <div class="p-6">
+         <div class="flex items-center mb-4"><span class="px-3 py-1 rounded-full text-xs font-medium" style="background-color: var(--accent-primary); color: white;">Prose</span>
+         </div>
+         <h3 class="font-heading text-xl font-semibold mb-3">Paris In The Rain</h3>
+         <p class="text-sm italic opacity-80 leading-relaxed">We are not a story. Not yet. We are a possibility, a maybe, a what-if wrapped in fleeting glances and stolen seconds.</p>
+        </div>
+       </article>
+       <article class="portfolio-item card-hover rounded-2xl overflow-hidden fade-in" data-category="words" style="background-color: var(--bg-primary);">
+        <div class="p-6">
+         <div class="flex items-center mb-4"><span class="px-3 py-1 rounded-full text-xs font-medium" style="background-color: var(--accent-secondary); color: white;">Poetry</span>
+         </div>
+         <h3 class="font-heading text-xl font-semibold mb-3">In Her Shadow</h3>
+         <p class="text-sm italic opacity-80 leading-relaxed">and the truth is—i don't know if i want to be her, or if i just want to be loved the way she is.</p>
+        </div>
+       </article><!-- Music Portfolio Items -->
+       <article class="portfolio-item card-hover rounded-2xl overflow-hidden fade-in" data-category="music" style="background-color: var(--bg-primary);">
+        <div class="p-6">
+         <div class="flex items-center mb-4"><span class="px-3 py-1 rounded-full text-xs font-medium" style="background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary)); color: white;">🎵 Music</span>
+         </div>
+         <h3 class="font-heading text-xl font-semibold mb-2">Di Akhir Perang</h3>
+         <p class="text-xs mb-3 opacity-60">by Nadin Amizah</p>
+         <p class="text-sm italic opacity-80 leading-relaxed">"Ku warnai tanganmu yang mati<br>
+           Biar kau lihat dunia tak lagi menyakiti"</p>
+        </div>
+       </article>
+       <article class="portfolio-item card-hover rounded-2xl overflow-hidden fade-in" data-category="music" style="background-color: var(--bg-primary);">
+        <div class="p-6">
+         <div class="flex items-center mb-4"><span class="px-3 py-1 rounded-full text-xs font-medium" style="background: linear-gradient(135deg, var(--accent-secondary), var(--accent-primary)); color: white;">🎵 Music</span>
+         </div>
+         <h3 class="font-heading text-xl font-semibold mb-2">Sugarplum Elegy</h3>
+         <p class="text-xs mb-3 opacity-60">by NIKI</p>
+         <p class="text-sm italic opacity-80 leading-relaxed">"Great was our love, it was one for the books<br>
+           We gave it the best we could<br>
+           But I won't recite all my lines just to watch you and I lie<br>
+           I'm so proud I got to love you once"</p>
+        </div>
+       </article>
+       <article class="portfolio-item card-hover rounded-2xl overflow-hidden fade-in" data-category="music" style="background-color: var(--bg-primary);">
+        <div class="p-6">
+         <div class="flex items-center mb-4"><span class="px-3 py-1 rounded-full text-xs font-medium" style="background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary)); color: white;">🎵 Music</span>
+         </div>
+         <h3 class="font-heading text-xl font-semibold mb-2">Bigger Than A Whole Sky</h3>
+         <p class="text-xs mb-3 opacity-60">by Taylor Swift</p>
+         <p class="text-sm italic opacity-80 leading-relaxed">"Every single thing to come has turned into ashes<br>
+           'Cause it's all over, it's not meant to be<br>
+           So I'll say words I don't believe"</p>
+        </div>
+       </article>
+      </div>
+     </div>
+    </section><!-- CV Section -->
+    <section id="cv" class="py-20 px-4 sm:px-6 lg:px-8">
+     <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12 fade-in"><span class="text-sm font-medium tracking-wider uppercase" style="color: var(--accent-primary);">Curriculum Vitae</span>
+       <h2 class="font-heading text-3xl sm:text-4xl font-semibold mt-2">About Nadine</h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8"><!-- Education -->
+       <div class="slide-left">
+        <div class="p-6 rounded-2xl h-full" style="background-color: var(--bg-secondary);">
+         <div class="flex items-center mb-6">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background-color: var(--accent-primary);">
+           <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z" /> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+           </svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold ml-4">Education</h3>
+         </div>
+         <div class="space-y-4">
+          <div class="border-l-2 pl-4" style="border-color: var(--accent-primary);">
+           <p class="font-medium">SMAN 1 Subang</p>
+           <p class="text-sm opacity-60">2023 – Present</p>
+          </div>
+          <div class="border-l-2 pl-4" style="border-color: var(--accent-secondary);">
+           <p class="font-medium">SMP IT Al-Majid</p>
+           <p class="text-sm opacity-60">2020 – 2023</p>
+          </div>
+          <div class="border-l-2 pl-4" style="border-color: var(--accent-primary);">
+           <p class="font-medium">SD PIT Bhaskara</p>
+           <p class="text-sm opacity-60">2014 – 2020</p>
+          </div>
+         </div>
+        </div>
+       </div><!-- Experience -->
+       <div class="slide-right">
+        <div class="p-6 rounded-2xl h-full" style="background-color: var(--bg-secondary);">
+         <div class="flex items-center mb-6">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background-color: var(--accent-secondary);">
+           <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+           </svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold ml-4">Experience</h3>
+         </div>
+         <div class="space-y-4">
+          <div class="border-l-2 pl-4" style="border-color: var(--accent-secondary);">
+           <p class="font-medium">Treasurer of PASSMANSA204</p>
+           <p class="text-sm opacity-60">2024 – 2025</p>
+          </div>
+          <div class="border-l-2 pl-4" style="border-color: var(--accent-primary);">
+           <p class="font-medium">Vice President of the Student Council</p>
+           <p class="text-sm opacity-70">SMP IT Al-Majid</p>
+           <p class="text-sm opacity-60">2021 – 2022</p>
+          </div>
+         </div>
+        </div>
+       </div><!-- Interests -->
+       <div class="slide-left">
+        <div class="p-6 rounded-2xl h-full" style="background-color: var(--bg-secondary);">
+         <div class="flex items-center mb-6">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background-color: var(--accent-primary);">
+           <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+           </svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold ml-4">Interests</h3>
+         </div>
+         <div class="flex flex-wrap gap-2"><span class="px-4 py-2 rounded-full text-sm" style="background-color: var(--bg-primary);">📺 Watching</span> <span class="px-4 py-2 rounded-full text-sm" style="background-color: var(--bg-primary);">🎵 Listening to music</span> <span class="px-4 py-2 rounded-full text-sm" style="background-color: var(--bg-primary);">✍️ Writing poetry</span> <span class="px-4 py-2 rounded-full text-sm" style="background-color: var(--bg-primary);">🍜 Enjoying good food</span>
+         </div>
+        </div>
+       </div><!-- Contact Info -->
+       <div class="slide-right">
+        <div class="p-6 rounded-2xl h-full" style="background-color: var(--bg-secondary);">
+         <div class="flex items-center mb-6">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background-color: var(--accent-secondary);">
+           <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+           </svg>
+          </div>
+          <h3 class="font-heading text-xl font-semibold ml-4">Contact</h3>
+         </div>
+         <div class="space-y-3"><a href="mailto:nadinenurulazzahra@gmail.com" class="flex items-center p-3 rounded-lg transition-all" style="background-color: var(--bg-primary);">
+           <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewbox="0 0 24 24" style="color: var(--accent-primary);"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+           </svg><span class="text-sm">nadinenurulazzahra@gmail.com</span> </a> <a href="https://instagram.com/nadineazrl" target="_blank" rel="noopener noreferrer" class="flex items-center p-3 rounded-lg transition-all" style="background-color: var(--bg-primary);">
+           <svg class="w-5 h-5 mr-3" fill="currentColor" viewbox="0 0 24 24" style="color: var(--accent-secondary);"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+           </svg><span class="text-sm">@nadineazrl</span> </a>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section><!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8" style="background-color: var(--bg-secondary);">
+     <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12 fade-in"><span class="text-sm font-medium tracking-wider uppercase" style="color: var(--accent-primary);">Get in Touch</span>
+       <h2 class="font-heading text-3xl sm:text-4xl font-semibold mt-2">Send a Message</h2>
+       <p class="mt-4 opacity-70">Have thoughts to share? I'd love to hear from you.</p>
+      </div>
+      <form id="contact-form" class="space-y-6 fade-in">
+       <div><label for="name" class="block text-sm font-medium mb-2">Your Name</label> <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-xl border-2 focus:outline-none transition-all" style="background-color: var(--bg-primary); border-color: transparent;" placeholder="Enter your name">
+       </div>
+       <div><label for="email" class="block text-sm font-medium mb-2">Email Address</label> <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-xl border-2 focus:outline-none transition-all" style="background-color: var(--bg-primary); border-color: transparent;" placeholder="Enter your email">
+       </div>
+       <div><label for="message" class="block text-sm font-medium mb-2">Your Message</label> <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 rounded-xl border-2 focus:outline-none transition-all resize-none" style="background-color: var(--bg-primary); border-color: transparent;" placeholder="Write your message here..."></textarea>
+       </div><button type="submit" id="submit-btn" class="w-full py-4 rounded-xl font-medium transition-all card-hover flex items-center justify-center" style="background-color: var(--accent-primary); color: white;"> <span id="submit-text">Send Message</span>
+        <svg id="submit-spinner" class="hidden w-5 h-5 ml-2 animate-spin" fill="none" viewbox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" /> <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
+        </svg></button>
+       <div id="form-message" class="hidden text-center p-4 rounded-xl"></div>
+      </form><!-- Messages List -->
+      <div id="messages-container" class="mt-12 hidden">
+       <h3 class="font-heading text-xl font-semibold mb-4 text-center">Recent Messages</h3>
+       <div id="messages-list" class="space-y-4"></div>
+      </div>
+     </div>
+    </section><!-- Footer -->
+    <footer class="py-12 px-4 sm:px-6 lg:px-8 text-center" style="background-color: var(--bg-primary);">
+     <div class="max-w-4xl mx-auto"><!-- Social Links -->
+      <div class="flex justify-center space-x-6 mb-8"><a href="mailto:nadinenurulazzahra@gmail.com" class="p-3 rounded-full transition-all card-hover" style="background-color: var(--bg-secondary);" aria-label="Email">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" style="color: var(--accent-primary);"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg></a> <a href="https://instagram.com/nadineazrl" target="_blank" rel="noopener noreferrer" class="p-3 rounded-full transition-all card-hover" style="background-color: var(--bg-secondary);" aria-label="Instagram">
+        <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24" style="color: var(--accent-primary);"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+        </svg></a>
+      </div>
+      <p class="font-heading text-xl italic mb-4" style="color: var(--accent-primary);">"Words, written with a listening heart."</p>
+      <p class="text-sm opacity-60">© 2026 Nadine Nurul Azzahra. All rights reserved.</p>
+     </div>
+    </footer>
+   </main>
+  </div><!-- Chatbot Button --> <button id="chatbot-btn" class="chatbot-btn fixed bottom-6 right-6 z-50 p-4 rounded-full shadow-lg transition-all" style="background-color: var(--accent-primary);" aria-label="Open chat">
+   <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+   </svg></button> <!-- Chatbot Modal -->
+  <div id="chatbot-modal" class="hidden fixed bottom-24 right-6 z-50 w-80 sm:w-96 rounded-2xl shadow-2xl overflow-hidden" style="background-color: var(--bg-secondary);">
+   <div class="p-4 flex items-center justify-between" style="background-color: var(--accent-primary);">
+    <div class="flex items-center">
+     <div class="w-10 h-10 rounded-full flex items-center justify-center text-white font-semibold" style="background-color: rgba(255,255,255,0.2);">
+      N
+     </div>
+     <div class="ml-3">
+      <p class="font-medium text-white">Nadine's Assistant</p>
+      <p class="text-xs text-white opacity-80">Online</p>
+     </div>
+    </div><button id="close-chat" class="text-white p-1" aria-label="Close chat">
+     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+     </svg></button>
+   </div>
+   <div id="chat-messages" class="h-64 overflow-y-auto p-4 space-y-3" style="background-color: var(--bg-primary);">
+    <div class="flex">
+     <div class="p-3 rounded-2xl rounded-tl-none max-w-[80%]" style="background-color: var(--bg-secondary);">
+      <p class="text-sm">Hello! 👋 Welcome to Nadine's world of words and music. How can I help you today?</p>
+     </div>
+    </div>
+   </div>
+   <div class="p-4" style="background-color: var(--bg-secondary);">
+    <div class="flex space-x-2"><input type="text" id="chat-input" class="flex-1 px-4 py-2 rounded-full text-sm focus:outline-none" style="background-color: var(--bg-primary);" placeholder="Type your message..."> <button id="send-chat" class="p-2 rounded-full" style="background-color: var(--accent-primary);" aria-label="Send message">
+      <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+      </svg></button>
+    </div>
+   </div>
+  </div><!-- Video Popup Button --> <button id="video-btn" class="hidden fixed bottom-6 left-6 z-50 p-3 rounded-full shadow-lg transition-all" style="background-color: var(--accent-secondary);" aria-label="Play video">
+   <svg class="w-5 h-5 text-white" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z" />
+   </svg></button>
+  <script>
+    // Configuration
+    const defaultConfig = {
+      hero_title: "A mind that thinks in words, a heart that listens to music.",
+      about_text: "Between melodies and quiet moments, Nadine writes poetry inspired by music and emotion. Writing becomes a gentle way to hold onto feelings that sound leaves behind."
+    };
+
+    let config = { ...defaultConfig };
+    let contactMessages = [];
+
+    // Element SDK Initialization
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (newConfig) => {
+          config = { ...defaultConfig, ...newConfig };
+          
+          const heroTitle = document.getElementById('hero-title');
+          if (heroTitle) {
+            const titleParts = (config.hero_title || defaultConfig.hero_title).split(',');
+            heroTitle.innerHTML = `${titleParts[0]},<br><span style="color: var(--accent-primary);">${titleParts[1] || ''}</span>`;
+          }
+          
+          const aboutText = document.getElementById('about-text');
+          if (aboutText) {
+            aboutText.textContent = config.about_text || defaultConfig.about_text;
+          }
+        },
+        mapToCapabilities: (config) => ({
+          recolorables: [],
+          borderables: [],
+          fontEditable: undefined,
+          fontSizeable: undefined
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ["hero_title", config.hero_title || defaultConfig.hero_title],
+          ["about_text", config.about_text || defaultConfig.about_text]
+        ])
+      });
+    }
+
+    // Data SDK for Contact Form
+    const dataHandler = {
+      onDataChanged(data) {
+        contactMessages = data;
+        renderMessages();
+      }
+    };
+
+    async function initDataSdk() {
+      if (window.dataSdk) {
+        const result = await window.dataSdk.init(dataHandler);
+        if (!result.isOk) {
+          console.error('Failed to initialize Data SDK');
+        }
+      }
+    }
+
+    function renderMessages() {
+      const container = document.getElementById('messages-container');
+      const list = document.getElementById('messages-list');
+      
+      if (contactMessages.length > 0) {
+        container.classList.remove('hidden');
+        
+        const existingItems = new Map([...list.children].map(el => [el.dataset.id, el]));
+        
+        contactMessages.slice(-5).reverse().forEach(msg => {
+          if (existingItems.has(msg.__backendId)) {
+            const el = existingItems.get(msg.__backendId);
+            el.querySelector('.msg-name').textContent = msg.name;
+            el.querySelector('.msg-email').textContent = msg.email;
+            el.querySelector('.msg-text').textContent = msg.message;
+            existingItems.delete(msg.__backendId);
+          } else {
+            const el = document.createElement('div');
+            el.dataset.id = msg.__backendId;
+            el.className = 'p-4 rounded-xl';
+            el.style.backgroundColor = 'var(--bg-primary)';
+            el.innerHTML = `
+              <div class="flex justify-between items-start mb-2">
+                <p class="msg-name font-medium">${msg.name}</p>
+                <span class="msg-email text-xs opacity-60">${msg.email}</span>
+              </div>
+              <p class="msg-text text-sm opacity-80">${msg.message}</p>
+            `;
+            list.appendChild(el);
+          }
+        });
+        
+        existingItems.forEach(el => el.remove());
+      } else {
+        container.classList.add('hidden');
+      }
+    }
+
+    // Contact Form Submission
+    document.getElementById('contact-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      
+      const submitBtn = document.getElementById('submit-btn');
+      const submitText = document.getElementById('submit-text');
+      const submitSpinner = document.getElementById('submit-spinner');
+      const formMessage = document.getElementById('form-message');
+      
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+      
+      if (contactMessages.length >= 999) {
+        formMessage.textContent = 'Maximum messages reached. Please try again later.';
+        formMessage.style.backgroundColor = '#fecaca';
+        formMessage.style.color = '#991b1b';
+        formMessage.classList.remove('hidden');
+        return;
+      }
+      
+      submitBtn.disabled = true;
+      submitText.textContent = 'Sending...';
+      submitSpinner.classList.remove('hidden');
+      
+      if (window.dataSdk) {
+        const result = await window.dataSdk.create({
+          name,
+          email,
+          message,
+          createdAt: new Date().toISOString()
+        });
+        
+        if (result.isOk) {
+          formMessage.textContent = 'Message sent successfully! Thank you for reaching out.';
+          formMessage.style.backgroundColor = 'var(--accent-primary)';
+          formMessage.style.color = 'white';
+          e.target.reset();
+        } else {
+          formMessage.textContent = 'Failed to send message. Please try again.';
+          formMessage.style.backgroundColor = '#fecaca';
+          formMessage.style.color = '#991b1b';
+        }
+      } else {
+        formMessage.textContent = 'Message received! (Demo mode)';
+        formMessage.style.backgroundColor = 'var(--accent-primary)';
+        formMessage.style.color = 'white';
+        e.target.reset();
+      }
+      
+      formMessage.classList.remove('hidden');
+      submitBtn.disabled = false;
+      submitText.textContent = 'Send Message';
+      submitSpinner.classList.add('hidden');
+      
+      setTimeout(() => {
+        formMessage.classList.add('hidden');
+      }, 5000);
+    });
+
+    // Theme Toggle
+    const themeToggle = document.getElementById('theme-toggle');
+    const sunIcon = document.getElementById('sun-icon');
+    const moonIcon = document.getElementById('moon-icon');
+    const html = document.documentElement;
+    const navbar = document.getElementById('navbar');
+
+    function updateTheme(isDark) {
+      if (isDark) {
+        html.classList.add('dark');
+        sunIcon.classList.remove('hidden');
+        moonIcon.classList.add('hidden');
+        navbar.style.backgroundColor = 'rgba(26, 21, 32, 0.9)';
+      } else {
+        html.classList.remove('dark');
+        sunIcon.classList.add('hidden');
+        moonIcon.classList.remove('hidden');
+        navbar.style.backgroundColor = 'rgba(253, 246, 249, 0.9)';
+      }
+    }
+
+    themeToggle.addEventListener('click', () => {
+      const isDark = !html.classList.contains('dark');
+      updateTheme(isDark);
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+
+    // Check saved theme
+    if (localStorage.getItem('theme') === 'dark') {
+      updateTheme(true);
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Scroll Animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          
+          // Animate progress bars
+          if (entry.target.querySelector('.progress-bar')) {
+            entry.target.querySelectorAll('.progress-bar').forEach(bar => {
+              const target = bar.dataset.target;
+              setTimeout(() => {
+                bar.style.width = target + '%';
+              }, 300);
+            });
+          }
+          
+          // Animate counters
+          if (entry.target.querySelector('.counter-number')) {
+            entry.target.querySelectorAll('.counter-number').forEach(counter => {
+              const target = parseInt(counter.dataset.target);
+              animateCounter(counter, target);
+            });
+          }
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in, .slide-left, .slide-right').forEach(el => {
+      observer.observe(el);
+    });
+
+    // Counter Animation
+    function animateCounter(element, target) {
+      let current = 0;
+      const increment = target / 50;
+      const timer = setInterval(() => {
+        current += increment;
+        if (current >= target) {
+          element.textContent = target;
+          clearInterval(timer);
+        } else {
+          element.textContent = Math.floor(current);
+        }
+      }, 30);
+    }
+
+    // Portfolio Filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        
+        // Update active state
+        filterBtns.forEach(b => {
+          b.classList.remove('active');
+          b.style.backgroundColor = 'var(--bg-primary)';
+          b.style.color = 'inherit';
+        });
+        btn.classList.add('active');
+        btn.style.backgroundColor = 'var(--accent-primary)';
+        btn.style.color = 'white';
+        
+        // Filter items
+        portfolioItems.forEach(item => {
+          const category = item.dataset.category;
+          if (filter === 'all' || category === filter) {
+            item.style.display = 'block';
+            item.style.animation = 'fadeIn 0.5s ease forwards';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Chatbot
+    const chatbotBtn = document.getElementById('chatbot-btn');
+    const chatbotModal = document.getElementById('chatbot-modal');
+    const closeChat = document.getElementById('close-chat');
+    const chatInput = document.getElementById('chat-input');
+    const sendChat = document.getElementById('send-chat');
+    const chatMessages = document.getElementById('chat-messages');
+
+    const chatResponses = {
+      'hello': "Hello! Nice to meet you! Feel free to explore Nadine's portfolio. 💫",
+      'hi': "Hi there! Welcome to Nadine's creative space! ✨",
+      'poetry': "Nadine loves writing poetry inspired by music and emotions. Check out the Portfolio section to read some of her works!",
+      'music': "Music is a big inspiration for Nadine! She particularly loves songs by Nadin Amizah, NIKI, and Taylor Swift. 🎵",
+      'contact': "You can reach Nadine at nadinenurulazzahra@gmail.com or on Instagram @nadineazrl. Feel free to use the contact form too!",
+      'about': "Nadine is a writer who finds comfort in music and poetry. She turns melodies into words and emotions into verses. 📝",
+      'default': "Thanks for your message! Feel free to explore the website or ask about Nadine's poetry, music inspirations, or how to get in touch. 💕"
+    };
+
+    chatbotBtn.addEventListener('click', () => {
+      chatbotModal.classList.toggle('hidden');
+    });
+
+    closeChat.addEventListener('click', () => {
+      chatbotModal.classList.add('hidden');
+    });
+
+    function addChatMessage(message, isUser) {
+      const div = document.createElement('div');
+      div.className = `flex ${isUser ? 'justify-end' : ''}`;
+      div.innerHTML = `
+        <div class="p-3 rounded-2xl ${isUser ? 'rounded-tr-none' : 'rounded-tl-none'} max-w-[80%]" style="background-color: ${isUser ? 'var(--accent-primary)' : 'var(--bg-secondary)'}; ${isUser ? 'color: white;' : ''}">
+          <p class="text-sm">${message}</p>
+        </div>
+      `;
+      chatMessages.appendChild(div);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function getChatResponse(input) {
+      const lowerInput = input.toLowerCase();
+      for (const key in chatResponses) {
+        if (lowerInput.includes(key) && key !== 'default') {
+          return chatResponses[key];
+        }
+      }
+      return chatResponses.default;
+    }
+
+    function sendChatMessage() {
+      const message = chatInput.value.trim();
+      if (message) {
+        addChatMessage(message, true);
+        chatInput.value = '';
+        
+        setTimeout(() => {
+          const response = getChatResponse(message);
+          addChatMessage(response, false);
+        }, 800);
+      }
+    }
+
+    sendChat.addEventListener('click', sendChatMessage);
+    chatInput.addEventListener('keypress', (e) => {
+      if (e.key === 'Enter') {
+        sendChatMessage();
+      }
+    });
+
+    // Smooth scroll for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Parallax effect on scroll
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          const scrolled = window.pageYOffset;
+          const flowers = document.querySelectorAll('.flower-decoration');
+          flowers.forEach((flower, index) => {
+            const speed = index === 0 ? 0.3 : 0.2;
+            flower.style.transform = `translateY(${scrolled * speed}px)`;
+          });
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+
+    // Initialize
+    initDataSdk();
+
+    // Add fadeIn keyframe
+    const style = document.createElement('style');
+    style.textContent = `
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    `;
+    document.head.appendChild(style);
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c892f69c4ade9cb',t:'MTc3MDE5NzgwMi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
